@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>631517419534-g9s8ofm6o4v4a1ej4fi93p9p3aj3k8hp.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.631517419534-g9s8ofm6o4v4a1ej4fi93p9p3aj3k8hp</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>631517419534-3oqga8it51csi387uooj7jdpft2ke176.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyAVxg48ooaFWT7XnqOsBxrZk3WpFZUlE90</string>
+	<key>GCM_SENDER_ID</key>
+	<string>631517419534</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.app.mintinvoices</string>
+	<key>PROJECT_ID</key>
+	<string>invoice-maker-6937d</string>
+	<key>STORAGE_BUCKET</key>
+	<string>invoice-maker-6937d.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:631517419534:ios:80236863a042cb8d64045f</string>
+	<key>DATABASE_URL</key>
+	<string>https://invoice-maker-6937d.firebaseio.com</string>
+</dict>
+</plist>

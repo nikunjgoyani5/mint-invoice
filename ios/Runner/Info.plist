@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Mint Invoice</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Mint Invoice</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.24</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>fb1215732226850186</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.631517419534-g9s8ofm6o4v4a1ej4fi93p9p3aj3k8hp</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>com.app.mintinvoices</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>mintinvoicesmaker</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>FacebookAppID</key>
+	<string>1215732226850186</string>
+	<key>FacebookClientToken</key>
+	<string>bed50c76d2b70261a5aa163423f6633f</string>
+	<key>FacebookDisplayName</key>
+	<string>Mint Invoice</string>
+	<key>GADApplicationIdentifier</key>
+	<string>ca-app-pub-3940256099942544~1458002511</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSAppleMusicUsageDescription</key>
+	<string>This app requires access to your Apple Music library to play and manage your music.</string>
+	<key>NSBiometricUsageDescription</key>
+	<string>We need your biometric information to verify your identity and ensure that only you can access your account.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>You can view and select Bluetooth thermal printers to print bills. Once selected, tap the printer icon in the app to print.</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>This app requires Bluetooth access to connect with the thermal printer for printing bills.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>We need camera access to let you take pictures of receipts and other documents to help you manage your finances.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Access to your contacts allows you to easily add clients from your contact book and manage your client list.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>We are using Face ID for authentication. This is a secure way to identify yourself.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>We need your location to provide relevant information while you use the app. Your location won't be shared with third parties.</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>We need access to your location so that we can provide continuous services even when the app is not actively in use.</string>
+	<key>NSLocationUsageDescription</key>
+	<string>We need access to your location to provide location-based services, such as directions to your destination and information about your surroundings.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>We need your permission to access your location while you are using the app. This will enable location-based services, such as directions to your destination.</string>
+	<key>NSNearbyInteractionUsageDescription</key>
+	<string>We need access to nearby interactions for location-based interactions. This will personalize your experience.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>We need to access your photo library to upload photos. Please allow access to continue.</string>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>We use your information, including phone numbers, to enhance communication with clients and to improve data management within the app. Allowing us to track activity helps us deliver a more personalized and seamless experience. Your data will always be kept secure and will not be shared with third parties without your consent.</string>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UIStatusBarHidden</key>
+	<false/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+</dict>
+</plist>

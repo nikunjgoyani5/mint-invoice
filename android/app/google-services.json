@@ -1,0 +1,119 @@
+{
+  "project_info": {
+    "project_number": "631517419534",
+    "firebase_url": "https://invoice-maker-6937d.firebaseio.com",
+    "project_id": "invoice-maker-6937d",
+    "storage_bucket": "invoice-maker-6937d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:631517419534:android:e2b96145bd99fa0b64045f",
+        "android_client_info": {
+          "package_name": "com.invoice.maker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "631517419534-1arpqc2nrkvo2615igph51u8egrkaa4j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.invoice.maker",
+            "certificate_hash": "08e68f90723df97d751ed81e9db3d96e0e4d778b"
+          }
+        },
+        {
+          "client_id": "631517419534-2q5i134obrbjlmdp3iob1r01d4lqkvn3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.invoice.maker",
+            "certificate_hash": "dcb3938e2646eb94ce55f9920e9d3f908f499855"
+          }
+        },
+        {
+          "client_id": "631517419534-501ht9me4ntjk9a0kscqni9mg4o2kr8b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.invoice.maker",
+            "certificate_hash": "18d89f372ec0c9856e161def5c592a4a7351d94c"
+          }
+        },
+        {
+          "client_id": "631517419534-8fn2g153o10v2jpdnuk5fqp98buu97a5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.invoice.maker",
+            "certificate_hash": "d197017b4000d3c1b75f7d8901dc6b103e78c6f2"
+          }
+        },
+        {
+          "client_id": "631517419534-dgbdvho80ig2k2ua78kiu98o9mi18992.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.invoice.maker",
+            "certificate_hash": "4599094df0e56d708ee1ac55b0d1d61855f26e1e"
+          }
+        },
+        {
+          "client_id": "631517419534-f46jhh5r3fmk36g8d3ouro0pelgjq5ib.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.invoice.maker",
+            "certificate_hash": "ee4f5813430f2fd4737c3ea862e8d415602e4ae9"
+          }
+        },
+        {
+          "client_id": "631517419534-kg6j747fc7t0e86k31cs8l4mljppkui1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.invoice.maker",
+            "certificate_hash": "9b86b14f17fef8cd3e3aa1759b7eb7f0ae382d93"
+          }
+        },
+        {
+          "client_id": "631517419534-o82q0jkfvi5gosi76qvrt76ia3shgdf0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.invoice.maker",
+            "certificate_hash": "46f84004534c5cbdc3e6d2ce3432291c33e0d895"
+          }
+        },
+        {
+          "client_id": "631517419534-q02tbqaq87mip4f65oikeubjslp2c766.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.invoice.maker",
+            "certificate_hash": "e0a7fff038076d23381590c76e149bc02a4dde00"
+          }
+        },
+        {
+          "client_id": "631517419534-usfvmomhi57ojbmdsgnkid6shsnimm22.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZGZYG59zAtpshgKzfCmti5XTM2SVIsGc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "631517419534-usfvmomhi57ojbmdsgnkid6shsnimm22.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "631517419534-g9s8ofm6o4v4a1ej4fi93p9p3aj3k8hp.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.app.mintinvoices"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

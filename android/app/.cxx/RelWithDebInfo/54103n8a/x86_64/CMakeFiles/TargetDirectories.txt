@@ -1,0 +1,2 @@
+C:/Users/DREAMWORLD/StudioProject/billme/android/app/.cxx/RelWithDebInfo/54103n8a/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/DREAMWORLD/StudioProject/billme/android/app/.cxx/RelWithDebInfo/54103n8a/x86_64/CMakeFiles/rebuild_cache.dir

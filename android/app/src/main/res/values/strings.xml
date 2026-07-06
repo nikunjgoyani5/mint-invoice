@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="facebook_app_id">1215732226850186</string>
+    <string name="facebook_client_token">bed50c76d2b70261a5aa163423f6633f</string>
+    <string name="fb_login_protocol_scheme">fb1215732226850186</string>
+    <string name="app_name">Mint Invoice</string>
+    <string name="ads_media_view">ads media view\n</string>
+    <string name="ads_icon">ads icon\n</string>
+    <string name="title">title</string>
+</resources>
