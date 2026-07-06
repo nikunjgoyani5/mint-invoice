@@ -1,0 +1,383 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #f7f8fa;
+}
+
+/* form input margin */
+.form-item {
+  margin-bottom: 14px !important;
+}
+
+/* Empty data description text */
+.ant-empty-normal {
+  font-size: 16px;
+}
+
+/* form input error */
+.ant-form-item-explain-error {
+  color: #ff4d4f !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  font-family: "Roboto", sans-serif;
+  margin-top: 2px;
+}
+
+/* form input */
+.ant-input {
+  color: #122751;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: "Roboto", sans-serif;
+}
+
+/* antd password input */
+.ant-input-affix-wrapper {
+  color: #122751 !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  font-family: "Roboto", sans-serif;
+}
+
+/* ant input placeholder */
+.ant-input::placeholder {
+  color: #8d94a3 !important;
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  font-family: "Roboto", sans-serif;
+}
+
+/* select input */
+.ant-select-selection-item {
+  color: #122751;
+  font-size: 14px;
+  font-weight: 500 !important;
+  font-family: "Roboto", sans-serif;
+}
+
+/* select input placeholder text */
+.form-select-input .ant-select-selection-placeholder {
+  color: #8d94a3 !important;
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  font-weight: 500;
+  font-family: "Roboto", sans-serif;
+}
+
+/* ant input label */
+.ant-form-item-label > label {
+  color: #122751 !important;
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  font-family: "Roboto", sans-serif;
+}
+
+/* header bg*/
+.ant-layout-header {
+  background-color: #fff !important;
+  /* border-radius: 12px !important; */
+  /* margin: 16px 16px 0 16px !important; */
+  /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important; */
+}
+
+/* Search Input */
+.ant-input-outlined:hover,
+.ant-input-outlined:focus,
+.ant-input-outlined-focused,
+.ant-input-outlined-active,
+.ant-input-outlined-active,
+.ant-input-affix-wrapper-focused {
+  border-color: #01b763 !important;
+  box-shadow: 0 0 0 2px rgba(1, 183, 99, 0.1) !important;
+}
+/* .ant-input-affix-wrapper:hover,
+.ant-input-affix-wrapper-selected {
+  border-color: #01b763 !important;
+  box-shadow: 0 0 0 2px rgba(1, 183, 99, 0.1) !important;
+} */
+
+.ant-select-focused .ant-select-selector,
+.ant-select-selector:focus,
+.ant-select-selector:active,
+.ant-select-selector:hover,
+.ant-select-selector.ant-select-selector-focused {
+  border-color: #01b763 !important;
+  box-shadow: 0 0 0 2px rgba(1, 183, 99, 0.1) !important;
+}
+
+/* Drawer tab bg */
+.custom-menu .ant-menu-item-selected {
+  color: #01b763 !important;
+  font-weight: 500;
+  background-color: #e6f9f1 !important;
+}
+
+.custom-menu .ant-menu-item-selected .ant-menu-item-icon {
+  color: #01b763 !important;
+}
+
+/* Table Styles */
+.themed-table {
+  background: #ffffff !important;
+}
+
+.ant-table-container table > thead > tr:first-child > *:first-child {
+  border-start-start-radius: 0px !important;
+}
+
+.ant-table-container table > thead > tr:first-child > *:last-child {
+  border-start-end-radius: 0px !important;
+}
+
+.themed-table .ant-table-thead > tr > th {
+  background-color: #ccf3e2 !important;
+  color: #01b763 !important;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 12px !important;
+  text-align: center !important;
+}
+
+.ant-table {
+  background: #fff !important;
+  border-radius: 0px !important;
+  overflow: hidden !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+}
+
+.ant-table-tbody > tr {
+  /* padding: 12px !important; */
+  color: #122751 !important;
+  font-size: 14px !important;
+  border-bottom: 1px solid #f0f0f0 !important;
+  text-align: center;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background: #e6f9f1 !important;
+}
+
+/* table data padding */
+.ant-table-cell {
+  padding: 12px !important;
+  overflow-wrap: break-word !important;
+  background-color: transparent !important;
+  text-align: center !important; 
+}
+
+/* Prevent empty table cell from creating height */
+.ant-table-wrapper .ant-table-tbody>tr>td:empty {
+  padding: 0 !important;
+  height: 0 !important;
+}
+
+/* Keep your hover effect */
+.ant-table-tbody > tr:hover > td {
+  background: #e6f9f1 !important;
+}
+/* Table Pagination */
+.ant-pagination {
+  margin: 20px !important;
+}
+
+.ant-pagination-item-active {
+  background-color: #01b763 !important;
+  border-color: #01b763 !important;
+}
+
+.ant-pagination-item-active a {
+  color: #fff !important;
+}
+
+.ant-pagination-item:hover {
+  border-color: #01b763 !important;
+}
+
+.ant-pagination-item:hover a {
+  color: #01b763 !important;
+}
+
+/* Breadcrumb */
+.ant-breadcrumb {
+  font-size: 14px !important;
+}
+
+.ant-breadcrumb-link {
+  color: #122751 !important;
+}
+
+.ant-breadcrumb-separator {
+  color: #8d94a3 !important;
+}
+
+/* Avatar and User Menu */
+/* .ant-avatar {
+  background: #e6f9f1 !important;
+  color: #01b763 !important;
+} */
+
+.ant-dropdown-menu {
+  border-radius: 8px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15) !important;
+}
+
+.ant-dropdown-menu-item:hover {
+  background-color: #e6f9f1 !important;
+  color: #01b763 !important;
+}
+
+/* Content Area */
+.ant-layout-content {
+  background: #fff !important;
+  border-radius: 12px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #01b763;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #019c54;
+}
+
+.ant-table-measure-row > td {
+  padding: 0 !important;
+}
+
+/* Force show size selector on all screens */
+.ant-pagination-options {
+  display: block !important;
+  gap: 10px;
+}
+
+/* Compact size selector on mobile */
+@media (max-width: 640px) {
+  .ant-pagination-options-size-changer.ant-select {
+    width: 80px !important;
+  }
+}
+
+
+/*  */
+/* ================================
+   DatePicker - Outer Styling
+================================== */
+/* Default style: no green border */
+.ant-picker,
+.ant-picker-outlined {
+  border-color: #d9d9d9 !important;
+  box-shadow: none !important;
+  font-family: "Roboto", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: #122751;
+  transition: all 0.3s ease;
+}
+
+/* Apply green border only on interaction */
+.ant-picker:hover,
+.ant-picker-focused,
+.ant-picker:focus,
+.ant-picker:active,
+.ant-picker.ant-picker-focused,
+.ant-picker.ant-picker-active,
+.ant-picker.ant-picker-open {
+  border-color: #01b763 !important;
+  box-shadow: 0 0 0 2px rgba(1, 183, 99, 0.1) !important;
+}
+
+/* ================================
+   DatePicker - Input & Placeholder
+================================== */
+.ant-picker-input > input {
+  font-family: "Roboto", sans-serif;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  color: #122751 !important;
+}
+
+
+.ant-picker-input > input::placeholder {
+  font-family: "Roboto", sans-serif;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: #122751 !important;
+}
+
+/* ================================
+   DatePicker - Calendar Selection
+================================== */
+
+.ant-picker-cell-range-start .ant-picker-cell-inner,
+.ant-picker-cell-range-end .ant-picker-cell-inner {
+  background: #01b763 !important;
+  color: #ffffff !important;
+  font-weight: 500 !important;
+}
+
+/* Hovered date inside calendar */
+.ant-picker-cell:hover .ant-picker-cell-inner {
+  background: #e6f9f1 !important;
+  color: #01b763 !important;
+}
+
+/* Disabled text (grayed out) */
+.ant-picker-disabled .ant-picker-input > input {
+  color: #d9d9d9 !important;
+}
+
+/* ================================
+   DatePicker - Icon Color (optional)
+================================== */
+/* .ant-picker-suffix {
+  color: #01b763 !important;
+} */
+
+.ant-picker-cell-in-view.ant-picker-cell-today .ant-picker-cell-inner::before {
+  border-color: #01b763 !important;
+}
+
+.ant-picker-range-separator {
+  display: none;
+}
+
+/* Optional: Adjust spacing if needed */
+.ant-picker-input {
+  padding: 0 8px;
+}
+
+/* .rpv-core__inner-page {
+  background-color: #313131 !important;
+}
+
+.rpv-core__inner-pages {
+  background-color: #313131 !important;
+} */
+@media (max-width: 768px) {
+  .mobile-range-picker .ant-picker-panels {
+    flex-direction: column !important;
+  }
+
+  .mobile-range-picker .ant-picker-panel {
+    width: 100% !important;
+  }
+}
+
+.custom-mobile-drawer .ant-drawer-header {
+  padding: 16px 12px 16px 16px !important; 
+}
